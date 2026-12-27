@@ -19,6 +19,7 @@ let current=0;
 function render(l){
  if(!Object.prototype.hasOwnProperty.call(content,l))l='en';
  const t=content[l];q('select').value=l;document.documentElement.lang=l==='zh'?'zh-Hans':l;
+ if(q('#join'))q('#join').textContent={es:'Colaborar',en:'Contribute',zh:'参与贡献'}[l];
  all('a[href^="community/"]').forEach(a=>a.href='community/index.html?lang='+l);
  all('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
  all('.demo').forEach(e=>e.href='demo/index.html#'+l);
