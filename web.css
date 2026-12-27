@@ -14,3 +14,12 @@ section[id]>small{font-size:clamp(1rem,1.35vw,1.125rem);letter-spacing:.08em}
  #benefits span{font-size:1.0625rem}
 }
 @media(max-width:480px){#benefits{grid-template-columns:1fr;gap:12px}}
+#join{color:var(--mint);font-weight:650;padding:12px 0}
+#join:hover{text-decoration:underline}
+.contribute{color:var(--mint);border-color:#40816e;background:#102822}
+.contribute:hover{background:#1b4237}
+.hero .actions{max-width:400px}
+.hero .actions .button{flex:1 0 auto;padding-inline:12px}
+.hero .actions .contribute{flex-basis:100%}
+@media(max-width:600px){#join{font-size:14px}nav:has(#join){gap:12px}}
+@media(max-width:445px){nav:has(#join) .brand span{display:none}}
