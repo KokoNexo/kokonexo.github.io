@@ -23,3 +23,6 @@ section[id]>small{font-size:clamp(1rem,1.35vw,1.125rem);letter-spacing:.08em}
 .hero .actions .contribute{flex-basis:100%}
 @media(max-width:600px){#join{font-size:14px}nav:has(#join){gap:12px}}
 @media(max-width:445px){nav:has(#join) .brand span{display:none}}
+
+/* KokoNexo identity: name remains visible at narrow widths. */
+nav .brand .brand-accent{display:inline!important;color:var(--mint);font-weight:800}.brand{gap:0}.brand .brand-accent{margin-left:0}.brand-tagline{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:650;color:var(--mint);margin:0 0 12px}.hero h1{max-width:15ch}
